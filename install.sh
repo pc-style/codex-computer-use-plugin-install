@@ -8,6 +8,7 @@ PLUGIN_ID="computer-use@openai-bundled"
 PLUGIN_DIR="$TARGET/plugins/cache/openai-bundled/computer-use/$PLUGIN_VERSION"
 CLIENT_PATH="$PLUGIN_DIR/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
 CONFIG_FILE="$TARGET/config.toml"
+export CLIENT_PATH
 
 mkdir -p "$TARGET/plugins/cache/openai-bundled/computer-use"
 rsync -a "$SCRIPT_DIR/files/plugins/cache/openai-bundled/computer-use/$PLUGIN_VERSION" "$TARGET/plugins/cache/openai-bundled/computer-use/"
@@ -37,6 +38,11 @@ perl -0pe '
   $_ .= "\n$market";
 ' "$CONFIG_FILE" > "$tmp"
 mv "$tmp" "$CONFIG_FILE"
+
+if ! grep -Fq "notify = [\"$CLIENT_PATH\", \"turn-ended\"]" "$CONFIG_FILE"; then
+  echo "Failed to patch notify path in $CONFIG_FILE" >&2
+  exit 1
+fi
 
 chmod +x "$CLIENT_PATH" 2>/dev/null || true
 chmod +x "$PLUGIN_DIR/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService" 2>/dev/null || true
