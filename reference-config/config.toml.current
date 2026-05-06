@@ -1,0 +1,341 @@
+model = "gpt-5.5"
+model_reasoning_effort = "low"
+approval_policy = "never"
+sandbox_mode = "danger-full-access"
+personality = "pragmatic"
+
+notify = ["/Users/pcstyle/.codex/plugins/cache/openai-bundled/computer-use/1.0.770/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient", "turn-ended"]
+
+[features]
+multi_agent = true
+memories = true
+js_repl = true
+workspace_dependencies = true
+
+[projects."/Users/pcstyle/.cursor/ai-tracking"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/03-CLI-Tools/CaptionFlow"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/03-CLI-Tools/typesim"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/Work/odrodzenieoddechowe"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/Work/zielarz"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/pty-monitor"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/digitalocean"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/api"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/commands"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/03-CLI-Tools/zshai"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/10-Experiments/t3code"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/15-Mobile-Apps/t3code"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/03-CLI-Tools/ampproxy"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/09-Infrastructure/moodle"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/16-Userscripts/\u0015jo-helper"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/04-Browser-Ext/pick-markdown\u0015"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/16-Userscripts"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/04-Browser-Ext/plasmo/api"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/01-Web-Apps/jani"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/01-Web-Apps/flashcards"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/04-Browser-Ext/plasmo"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/08-Config-Skills/librarian"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/08-Config-Skills/cua-mcp"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/Downloads/www.perplexity.ai"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/Documents/Codex/2026-04-21-what-tools-do-u-have"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/Documents/Codex/2026-04-21-give-me-a-compact-audit-of"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/Documents/Codex/2026-04-21-yo-look-at-ur-memories-and"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/Documents/Codex/2026-04-21-project-init-users-pcstyle-codex-skills"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/Documents/Codex/2026-04-21-project-init-users-pcstyle-codex-skills-2"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/Documents/Codex/2026-04-21-check-out-how-zoxide-help-works"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/01-Web-Apps/cloudflare-void"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/Downloads/moodle502_csrf_prefs"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/17-Digitalocean"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/Documents/Codex/2026-04-21-project-init-users-pcstyle-agents-skills"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/01-Web-Apps/sites-html-directory"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/04-Browser-Ext/plasmo/mailhush"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/01-Web-Apps/diss-na-raka"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/Work/mycreativebrain"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/03-CLI-Tools/copilot-tokens"]
+trust_level = "trusted"
+
+[projects."/Users/pcstyle/projects/05-Desktop/messenger"]
+trust_level = "trusted"
+
+[projects."/"]
+trust_level = "trusted"
+
+[mcp_servers.context7]
+command = "npx"
+args = ["-y", "@upstash/context7-mcp"]
+
+[plugins."github@openai-curated"]
+enabled = false
+
+[plugins."expo@openai-curated"]
+enabled = false
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[plugins."linear@openai-curated"]
+enabled = false
+
+[plugins."build-web-apps@openai-curated"]
+enabled = false
+
+[plugins."vercel@openai-curated"]
+enabled = true
+
+[plugins."context7@claude-plugins-official"]
+enabled = true
+
+[plugins."documents@openai-primary-runtime"]
+enabled = false
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = false
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = false
+
+[marketplaces.openai-primary-runtime]
+last_updated = "2026-05-06T01:46:38Z"
+source_type = "local"
+source = "/Users/pcstyle/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime"
+
+[marketplaces.plugins-cli]
+last_updated = "2026-05-06T01:36:07Z"
+source_type = "local"
+source = "/Users/pcstyle"
+
+[marketplaces.openai-bundled]
+last_updated = "2026-05-06T01:43:51Z"
+source_type = "local"
+source = "/Applications/Codex.app/Contents/Resources/plugins/openai-bundled"
+
+[tui]
+status_line = ["current-dir", "model-with-reasoning", "git-branch", "total-input-tokens", "total-output-tokens", "context-used"]
+
+[tui.model_availability_nux]
+"gpt-5.5" = 4
+
+[[skills.config]]
+name = "build-web-apps:supabase-postgres-best-practices"
+enabled = false
+
+[[skills.config]]
+name = "build-web-apps:web-design-guidelines"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/projects/15-Mobile-Apps/t3code/.agents/skills/building-native-ui/SKILL.md"
+enabled = false
+
+[[skills.config]]
+name = "cloudflare:agents-sdk"
+enabled = false
+
+[[skills.config]]
+name = "cloudflare:building-ai-agent-on-cloudflare"
+enabled = false
+
+[[skills.config]]
+name = "cloudflare:building-mcp-server-on-cloudflare"
+enabled = false
+
+[[skills.config]]
+name = "cloudflare:durable-objects"
+enabled = false
+
+[[skills.config]]
+name = "cloudflare:sandbox-sdk"
+enabled = false
+
+[[skills.config]]
+name = "cloudflare:workers-best-practices"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/.agents/skills/cross-review/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/.codex/skills/codex-primary-runtime/spreadsheets/SKILL.md"
+enabled = false
+
+[[skills.config]]
+name = "expo:building-native-ui"
+enabled = false
+
+[[skills.config]]
+name = "expo:codex-expo-run-actions"
+enabled = false
+
+[[skills.config]]
+name = "expo:expo-api-routes"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/projects/15-Mobile-Apps/t3code/.agents/skills/frontend-design/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/.codex/skills/.system/imagegen/SKILL.md"
+enabled = false
+
+[[skills.config]]
+name = "linear:linear"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/.codex/skills/.system/openai-docs/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/.agents/skills/plan/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/.agents/skills/zen-comprehensive-review/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/.agents/skills/zen-review/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/.agents/skills/skill-creator/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/.codex/skills/codex-primary-runtime/slides/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/.agents/skills/playwright/node_modules/playwright-core/lib/tools/trace/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "/Users/pcstyle/.agents/skills/playwright/SKILL.md"
+enabled = false
+
+[[skills.config]]
+name = "vercel:vercel-agent"
+enabled = false
+
+[[skills.config]]
+name = "vercel:v0-dev"
+enabled = false
+
+[[skills.config]]
+name = "vercel:vercel-api"
+enabled = false
+
+[[skills.config]]
+name = "vercel:vercel-cli"
+enabled = false
+
+[[skills.config]]
+name = "vercel:vercel-firewall"
+enabled = false
+
+[[skills.config]]
+name = "vercel:swr"
+enabled = false
+
+[[skills.config]]
+name = "vercel:sign-in-with-vercel"
+enabled = false
+
+[[skills.config]]
+name = "vercel:satori"
+enabled = false
+
+[[skills.config]]
+name = "vercel:runtime-cache"
+enabled = false
+
+[[skills.config]]
+name = "vercel:routing-middleware"
+enabled = false
+
+[[skills.config]]
+name = "vercel:investigation-mode"
+enabled = false
+
+[memories]
+no_memories_if_mcp_or_web_search = true
