@@ -1,2 +1,11 @@
 .DS_Store
 *.log
+
+# Never stage copied Codex plugin caches or application bundles.
+/files/plugins/cache/
+/files/**/*.app/
+
+# Never stage Codex user/current state snapshots.
+/reference-config/codex-global-state*.current
+/reference-config/config.toml.current
+/reference-config/models_cache.json.current

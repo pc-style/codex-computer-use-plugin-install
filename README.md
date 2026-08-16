@@ -1,43 +1,15 @@
-# Codex Computer Use Plugin Install
+# Codex Computer Use Plugin Install — Containment Notice
 
-This package contains the `computer-use@openai-bundled` plugin files copied from:
+## Current-tree remediation
 
-`/Users/pcstyle/.codex/plugins/cache/openai-bundled/computer-use/1.0.770`
+This repository no longer distributes the previously copied Computer Use plugin bundle or Codex user state. The copied vendor assets, executable application bundles, proprietary resources, prompts, manifests, signatures/profiles, and reference configuration/state were removed from the current tree.
 
-It installs the local bundled Computer Use plugin directly into a Codex config directory. This can make the plugin available on machines or accounts where the in-app marketplace does not currently expose it, including cases where marketplace availability differs by region.
+**Do not redistribute proprietary binaries or vendor application bundles through this repository.** Obtain Codex and plugins only through official source or installer channels. Before adding any third-party artifact, validate its provenance and confirm that its license permits redistribution.
 
-It also includes reference copies of the changed config/state files under `reference-config/`. The installer does not overwrite those state files.
+No local installer is provided here. Use the vendor's official installation and plugin-discovery mechanisms rather than copying cached plugin artifacts or another user's configuration/state.
 
-## Install
+## Outstanding historical review
 
-```sh
-./install.sh
-```
+This remediation removes affected material only from the current branch tree. It does **not** remove material from Git history. A full-history, legal, and retention review remains outstanding and requires a separately approved plan before any history-changing action is considered.
 
-To install into a different Codex home:
-
-```sh
-./install.sh /path/to/.codex
-```
-
-The installer copies the plugin bundle and patches `config.toml` with:
-
-```toml
-notify = ["/path/to/.codex/plugins/cache/openai-bundled/computer-use/1.0.770/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient", "turn-ended"]
-
-[plugins."computer-use@openai-bundled"]
-enabled = true
-
-[marketplaces.openai-bundled]
-last_updated = "2026-05-06T01:43:51Z"
-source_type = "local"
-source = "/Applications/Codex.app/Contents/Resources/plugins/openai-bundled"
-```
-
-The installer saves a timestamped backup of the existing `config.toml` before editing.
-
-## Notes
-
-- The bundled plugin is proprietary OpenAI software copied from a local Codex installation.
-- The installer only copies files and patches `config.toml`.
-- Restart Codex after installing so plugin discovery reloads.
+Repository visibility is also a separate control and does not replace provenance, licensing, or historical review.
